@@ -1,41 +1,120 @@
 <div align="center">
 
-# Kritesh Singh Chouhan — AI/ML Portfolio
+# 🚀 Kritesh Singh Chouhan 🚀
 
-A fast, responsive, SEO-friendly personal portfolio showcasing Generative AI, RAG and multi-agent projects.
+### AI Engineer & ML Developer
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-brightgreen?style=for-the-badge&logo=netlify)](https://my-portfolio-c23.netlify.app)
-![Next.js](https://img.shields.io/badge/Next.js-App%20Router-black?style=for-the-badge&logo=nextdotjs)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.0.0-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Live-brightgreen?style=for-the-badge)
+![Type](https://img.shields.io/badge/Type-Personal%20Portfolio-0A66C2?style=for-the-badge)
 
-**Live:** [https://my-portfolio-c23.netlify.app](https://my-portfolio-c23.netlify.app)
+A modern personal portfolio built with Next.js and TypeScript. Explore my Generative AI, RAG and multi-agent projects, work experience, skills, and resume, all in one fast, responsive site.
+
+*Turning complex AI ideas into simple, useful software.*
 
 </div>
 
 ---
 
-## About
+## 🌐 Live Demo
 
-This is the source code of my personal portfolio website. I'm a B.Tech AI & ML student at JIET Jodhpur who builds practical AI applications using Python, Machine Learning, LLMs and RAG pipelines. The site presents my experience, projects, skills and resume in one place, and is built to be fast, accessible and easy to discover on search engines.
+<div align="center">
 
-## Features
+### **[▶️ VISIT PORTFOLIO - Live Demo](https://my-portfolio-c23.netlify.app)**
 
-- **Single-page layout** with smooth navigation: Home, About, Work, Projects, Skills, Resume and Contact
-- **Project showcase** with category filters (All, GenAI & RAG, Agents & ML, Interactive Apps), tech tags, source code and live demo links
-- **Work experience timeline** with internships and training
-- **Skills section** grouped by languages, tools, AI concepts and core CS
-- **Dedicated resume page** at `/resume`
-- **API routes** for backend functionality (see `src/app/api`)
-- **SEO ready**: Open Graph and Twitter card metadata, `robots.ts` and `sitemap.ts`
-- **Responsive design** that works on mobile, tablet and desktop
-- **Custom favicon** via `icon.svg`
+*Browse my projects, filter by category, view my resume, and get in touch right in your browser!*
 
-## Featured Projects
+</div>
+
+---
+
+## ✨ Features
+
+- 🏠 **Hero Section** - Clean introduction with quick links to Resume, GitHub, LinkedIn, and Work
+- 👨‍💻 **About Me** - Profile photo and a short story of my journey in AI & ML
+- 💼 **Work Experience** - Internship and training timeline with highlights and tech tags
+- 🧠 **Project Showcase** - 8 AI projects with descriptions, tech stacks, source code, and live demo links
+- 🔎 **Category Filters** - Filter projects by All, GenAI & RAG, Agents & ML, and Interactive Apps
+- 🛠️ **Skills** - Grouped by languages and frameworks, tools and databases, AI concepts, and core CS
+- 📄 **Resume Page** - Dedicated `/resume` page
+- 📬 **Contact Section** - Email and LinkedIn links for internships and collaborations
+- 🔌 **API Routes** - Backend routes built into the Next.js app
+- 🔍 **SEO Ready** - Open Graph and Twitter metadata, auto-generated `robots.txt` and `sitemap.xml`
+- 📱 **Fully Responsive** - Works on mobile, tablet, and desktop
+
+---
+
+## 🏁 Quick Start
+
+### Use Online
+No installation needed! [Visit the live portfolio](https://my-portfolio-c23.netlify.app)
+
+### Run Locally
+
+**Prerequisites:** [Node.js](https://nodejs.org/) 18.18 or later and npm
+
+1. Clone the repository:
+```bash
+git clone https://github.com/kschouhanpali-coder/<your-repo-name>.git
+cd <your-repo-name>
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Set up environment variables:
+```bash
+cp .env.example .env.local
+```
+Then fill in the values listed in `.env.example`.
+
+4. Start the development server:
+```bash
+npm run dev
+```
+
+5. Open `http://localhost:3000` in your browser
+
+### Build for Production
+```bash
+npm run build
+npm run start
+```
+
+---
+
+## 🎯 How to Use
+
+1. **Explore** - scroll through Home, About, Work, Projects, Skills, and Contact
+2. **Filter** - pick a category in **Projects** to narrow down the work
+3. **Try a project** - click **Live Demo** or **Source Code** on any project card
+4. **Resume** - open the **Resume** page to view my full resume
+5. **Connect** - use **Say Hello** or LinkedIn to reach out
+
+---
+
+## 🗂️ Portfolio Sections
+
+| Section | Description |
+|---------|-------------|
+| **🏠 Home** | Introduction and quick links |
+| **👤 About** | Who I am, education, and what I'm looking for |
+| **💼 Work** | Generative AI and Python training experience |
+| **🧠 Projects** | Filterable showcase of AI, RAG, and agent projects |
+| **🛠️ Skills** | Languages, tools, AI concepts, and CS fundamentals |
+| **📄 Resume** | Dedicated resume page |
+| **📬 Contact** | Email and LinkedIn |
+
+---
+
+## 🧠 Featured Projects
 
 | Project | Description |
-| --- | --- |
-| **ResumeIQ** | AI resume analyzer and optimizer using Claude and Groq, with ATS scoring and skill-gap diagnostics |
+|---------|-------------|
+| **ResumeIQ** | AI resume analyzer with dual-LLM ATS scoring, skill-gap diagnostics, and bullet optimization ([Source](https://github.com/kschouhanpali-coder/ResumeIQ)) |
 | **RAG-Forge** | Interactive RAG pipeline studio for document retrieval and evaluation |
 | **Nova-Agent** | Multi-agent AI platform for agentic workflows |
 | **JIET AI Assistant** | Campus knowledge RAG chatbot |
@@ -44,121 +123,76 @@ This is the source code of my personal portfolio website. I'm a B.Tech AI & ML s
 | **AlumConnect** | AI-powered alumni guidance chatbot |
 | **Pro-Chess** | Browser chess engine and game analyzer |
 
-## Tech Stack
+---
 
-- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+## 💻 Technologies Used
+
+- **Framework:** Next.js (App Router)
 - **Language:** TypeScript
-- **UI:** React, CSS (`globals.css`)
+- **UI:** React, CSS
 - **Linting:** ESLint
-- **Deployment:** [Netlify](https://www.netlify.com/)
+- **SEO:** Next.js Metadata API, `robots.ts`, `sitemap.ts`
+- **Deployment:** Netlify
 
-## Project Structure
+---
+
+## 📁 Project Structure
 
 ```
 Portfolio/
-├── public/                # Static assets (profile image, etc.)
+├── public/               # Static assets (profile image, etc.)
 ├── src/
 │   ├── app/
-│   │   ├── api/           # API routes
-│   │   ├── projects/      # Projects pages
-│   │   ├── resume/        # Resume page
-│   │   ├── globals.css    # Global styles
-│   │   ├── icon.svg       # Favicon
-│   │   ├── layout.tsx     # Root layout & metadata
-│   │   ├── page.tsx       # Home page
-│   │   ├── robots.ts      # robots.txt generation
-│   │   └── sitemap.ts     # sitemap.xml generation
-│   ├── components/        # Reusable UI components
-│   └── data/              # Content: projects, experience, skills
-├── .env.example           # Example environment variables
+│   │   ├── api/          # API routes
+│   │   ├── projects/     # Projects pages
+│   │   ├── resume/       # Resume page
+│   │   ├── globals.css   # Global styles
+│   │   ├── icon.svg      # Favicon
+│   │   ├── layout.tsx    # Root layout and metadata
+│   │   ├── page.tsx      # Home page
+│   │   ├── robots.ts     # robots.txt generation
+│   │   └── sitemap.ts    # sitemap.xml generation
+│   ├── components/       # Reusable UI components
+│   └── data/             # Projects, experience, and skills content
+├── .env.example          # Example environment variables
 ├── eslint.config.mjs
 ├── next.config.ts
 ├── package.json
-└── tsconfig.json
+├── tsconfig.json
+└── README.md
 ```
 
-## Getting Started
+---
 
-### Prerequisites
+## 🎨 Customization
 
-- [Node.js](https://nodejs.org/) 18.18 or later
-- npm (comes with Node.js)
-
-### Installation
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/kschouhanpali-coder/<your-repo-name>.git
-
-# 2. Go into the project folder
-cd <your-repo-name>
-
-# 3. Install dependencies
-npm install
-```
-
-### Environment Variables
-
-Copy the example file and fill in your own values:
-
-```bash
-cp .env.example .env.local
-```
-
-Check `.env.example` for the list of required variables.
-
-### Run the development server
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-### Build for production
-
-```bash
-npm run build
-npm run start
-```
-
-## Customization
-
-All portfolio content lives in `src/data`. To make this portfolio your own:
-
-1. Update your details, projects, experience and skills in `src/data`
-2. Replace the profile image and resume in `public/`
-3. Update site metadata in `src/app/layout.tsx`
+1. Update your details, projects, experience, and skills in `src/data`
+2. Replace the profile image and resume files in `public/`
+3. Edit site metadata in `src/app/layout.tsx`
 4. Update the site URL in `src/app/sitemap.ts` and `src/app/robots.ts`
 
-## Deployment
+---
 
-The site is deployed on **Netlify**. To deploy your own copy:
+## 📬 Contact
 
-1. Push the project to GitHub
-2. Import the repository on [Netlify](https://app.netlify.com/)
-3. Add the environment variables from `.env.example` in the Netlify dashboard
-4. Deploy
+I'm currently looking for **AI & ML engineering internships**. Reach out about roles, projects, or collaborations.
 
-It also works on [Vercel](https://vercel.com/) with no extra configuration.
+- 📧 **Email:** [kschouhanpali@gmail.com](mailto:kschouhanpali@gmail.com)
+- 💼 **LinkedIn:** [Kritesh Singh Chouhan](https://www.linkedin.com/in/kritesh-singh-chouhan-5396b5328/)
+- 🐙 **GitHub:** [kschouhanpali-coder](https://github.com/kschouhanpali-coder)
 
-## Contact
+---
 
-**Kritesh Singh Chouhan** — AI/ML Engineer & Generative AI Developer
+## 📝 License
 
-- Email: [kschouhanpali@gmail.com](mailto:kschouhanpali@gmail.com)
-- LinkedIn: [kritesh-singh-chouhan](https://www.linkedin.com/in/kritesh-singh-chouhan-5396b5328/)
-- GitHub: [kschouhanpali-coder](https://github.com/kschouhanpali-coder)
-- Portfolio: [my-portfolio-c23.netlify.app](https://my-portfolio-c23.netlify.app)
-
-I'm currently looking for AI & ML engineering internships. Feel free to reach out about roles, projects or collaborations.
+MIT License - Free to use and modify
 
 ---
 
 <div align="center">
 
-If you like this project, consider giving it a star.
+**[Live Demo](https://my-portfolio-c23.netlify.app) | [GitHub](https://github.com/kschouhanpali-coder) | [LinkedIn](https://www.linkedin.com/in/kritesh-singh-chouhan-5396b5328/)**
 
-© 2026 Kritesh Singh Chouhan. All rights reserved.
+*Turning complex AI ideas into simple, useful software.* 🚀
 
 </div>
