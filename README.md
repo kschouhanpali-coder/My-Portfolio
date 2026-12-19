@@ -2,6 +2,6 @@
 
 ## 🌐 Live Demo
 
-### **[▶️ VISIT PORTFOLIO - Live Demo](https://my-portfolio-c23.netlify.app)**
+### **[▶️ VISIT PORTFOLIO - Live Demo](https://my-portfolio-c1.netlify.app)**
 
 </div>
